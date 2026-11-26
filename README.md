@@ -25,7 +25,15 @@ I enjoy building intelligent applications that combine AI, machine learning and 
 - Strengthen DSA and problem-solving.
 - Learn system design and deployment.
 - Contribute to open-source projects.
+---
 
+## 📊 GitHub Analytics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=srinihalreddy797&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=srinihalreddy797&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=srinihalreddy797&theme=tokyonight&hide_border=true)
 ## 📫 Connect
 
 - GitHub: https://github.com/srinihalreddy797
