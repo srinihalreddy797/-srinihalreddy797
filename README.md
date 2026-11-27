@@ -32,6 +32,32 @@ I enjoy building intelligent applications that combine AI, machine learning and 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=srinihalreddy797&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=srinihalreddy797&layout=compact&theme=tokyonight&hide_border=true)
+---
+
+## 🧠 What I'm Learning — RAG
+
+Currently exploring Retrieval-Augmented Generation (RAG), a technique that helps Large Language Models answer questions using external knowledge.
+
+### RAG Pipeline
+
+1. **Data Ingestion** — Collect and prepare documents.
+2. **Chunking** — Split documents into smaller pieces.
+3. **Embeddings** — Convert text into numerical vectors.
+4. **Vector Database** — Store embeddings using ChromaDB.
+5. **Retrieval** — Find relevant information using semantic search.
+6. **Generation** — Use an LLM to generate context-aware answers.
+
+### Technologies Exploring
+
+- Python
+- Sentence Transformers
+- ChromaDB
+- Gemini API
+- FastAPI
+
+Learning by building real-world AI applications with MenuMind AI.
+
+
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=srinihalreddy797&theme=tokyonight&hide_border=true)
 ## 📫 Connect
