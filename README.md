@@ -56,7 +56,29 @@ Currently exploring Retrieval-Augmented Generation (RAG), a technique that helps
 - FastAPI
 
 Learning by building real-world AI applications with MenuMind AI.
+---
 
+## 🔍 What I'm Learning — Vector Embeddings & Semantic Search
+
+Exploring how AI systems understand the meaning of text instead of relying only on exact keyword matches.
+
+### Key Concepts
+
+- **Embeddings:** Numerical representations of text that capture semantic meaning.
+- **Vector Databases:** Systems that store and search vector embeddings efficiently.
+- **Similarity Search:** Finds information based on semantic relevance.
+- **Semantic Search:** Retrieves results based on meaning rather than exact words.
+
+### Tools Exploring
+- Sentence Transformers
+- ChromaDB
+- Python
+- Vector Similarity Search
+
+### Practical Application
+In MenuMind AI, semantic search helps users discover relevant dishes even when their questions do not contain the exact words used in the menu.
+
+Learning by implementing these concepts in real-world AI applications.
 
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=srinihalreddy797&theme=tokyonight&hide_border=true)
